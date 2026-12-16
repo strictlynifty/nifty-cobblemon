@@ -282,3 +282,5 @@ trainer series, card rewards) assume this set. Minecraft 1.21.1, Fabric, Cobblem
 No hostnames, IPs, player names or credentials. Paths come from `$COBBLEMON_DIR`, the server
 address from `$WIKI_SERVER_ADDR`, and the ssh alias from `$WIKI_HOST` - all via `local.env`,
 which is gitignored. The rcon password is read from a file on the server that has never been
+committed.
+
