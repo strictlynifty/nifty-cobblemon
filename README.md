@@ -280,3 +280,5 @@ No hostnames, IPs, player names or credentials. Paths come from `$COBBLEMON_DIR`
 address from `$WIKI_SERVER_ADDR`, and the ssh alias from `$WIKI_HOST` - all via `local.env`,
 which is gitignored. The rcon password is read from a file on the server that has never been
 committed.
+
+Nifty Cobblemon is free. Liked it? [Tip this release](https://strictlynifty.gumroad.com/l/nifty-cobblemon) · More free downloads: [strictlynifty.gumroad.com](https://strictlynifty.gumroad.com)
