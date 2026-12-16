@@ -5,6 +5,9 @@ two small sidemods, some datapacks that wire mods together, and the scripts that
 
 Public domain (CC0). Take anything, change anything, no credit needed, no need to ask.
 
+Nifty Cobblemon is free. Liked it? [Tip this release](https://strictlynifty.gumroad.com/l/nifty-cobblemon) · More free downloads: [strictlynifty.gumroad.com](https://strictlynifty.gumroad.com)
+
+
 Built on other people's work — go give them a look:
 [Cobblemon](https://cobblemon.com) ·
 [Cobblemon Cards](https://github.com/Howlite-UI/CobblemonCards) (CC0, by Howlite) ·
@@ -279,6 +282,3 @@ trainer series, card rewards) assume this set. Minecraft 1.21.1, Fabric, Cobblem
 No hostnames, IPs, player names or credentials. Paths come from `$COBBLEMON_DIR`, the server
 address from `$WIKI_SERVER_ADDR`, and the ssh alias from `$WIKI_HOST` - all via `local.env`,
 which is gitignored. The rcon password is read from a file on the server that has never been
-committed.
-
-Nifty Cobblemon is free. Liked it? [Tip this release](https://strictlynifty.gumroad.com/l/nifty-cobblemon) · More free downloads: [strictlynifty.gumroad.com](https://strictlynifty.gumroad.com)
